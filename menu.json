@@ -1,24 +1,4 @@
 {
-  "2026-11-30": {
-    "date": "2026.11.30",
-    "breakfast": [
-      "정식(1000)",
-      "참치김치덮밥",
-      "미역된장국",
-      "고구마맛탕",
-      "단무지"
-    ],
-    "lunch": [
-      "정식(4500)",
-      "소불고기덮밥(beef included)",
-      "맑은우동국물",
-      "감자고로케",
-      "요쿠르트",
-      "배추김치"
-    ],
-    "dinner": null,
-    "weekday": 0
-  },
   "2026-12-01": {
     "date": "2026.12.01",
     "breakfast": [
@@ -102,5 +82,12 @@
     "lunch": null,
     "dinner": null,
     "weekday": 6
+  },
+  "2026-12-07": {
+    "date": "2026.12.07",
+    "breakfast": null,
+    "lunch": null,
+    "dinner": null,
+    "weekday": 0
   }
 }
