@@ -1,24 +1,4 @@
 {
-  "2026-12-07": {
-    "date": "2026.12.07",
-    "breakfast": [
-      "정식(1000)",
-      "새우튀김카레라이스(pork included)",
-      "유부된장국",
-      "배추김치"
-    ],
-    "lunch": [
-      "정식(5500)",
-      "고구마치즈돈까스(pork included)"
-    ],
-    "dinner": [
-      "정식(1000)",
-      "닭갈비덮밥(chicken included)",
-      "맑은미역국",
-      "단무지"
-    ],
-    "weekday": 0
-  },
   "2026-12-08": {
     "date": "2026.12.08",
     "breakfast": [
@@ -124,5 +104,19 @@
     "lunch": null,
     "dinner": null,
     "weekday": 6
+  },
+  "2026-12-14": {
+    "date": "2026.12.14",
+    "breakfast": null,
+    "lunch": [
+      "정식(6000)",
+      "육개장(beef included)",
+      "바싹불고기육전(pork included)",
+      "순대야채볶음",
+      "숙주나물",
+      "깍두기"
+    ],
+    "dinner": null,
+    "weekday": 0
   }
 }
