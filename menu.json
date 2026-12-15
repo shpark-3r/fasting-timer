@@ -1,43 +1,4 @@
 {
-  "2026-12-14": {
-    "date": "2026.12.14",
-    "breakfast": [
-      "정식(1000)",
-      "참치야채죽",
-      "메추리알장조림",
-      "우리쌀씨리얼",
-      "우유",
-      "깍두기"
-    ],
-    "lunch": [
-      "정식(4500)",
-      "부대찌개(pork included)",
-      "미니돈까스(pork included)",
-      "도시락김",
-      "깍두기"
-    ],
-    "dinner": null,
-    "weekday": 0
-  },
-  "2026-12-15": {
-    "date": "2026.12.15",
-    "breakfast": [
-      "정식(1000)",
-      "하이라이스(pork included)",
-      "함박스테이크(pork included)",
-      "맑은우동국물",
-      "배추김치"
-    ],
-    "lunch": [
-      "정식(5500)",
-      "고기국수(pork included)",
-      "후리가케주먹밥",
-      "메밀전병",
-      "배추김치"
-    ],
-    "dinner": null,
-    "weekday": 1
-  },
   "2026-12-16": {
     "date": "2026.12.16",
     "breakfast": [
@@ -106,5 +67,19 @@
     "lunch": null,
     "dinner": null,
     "weekday": 6
+  },
+  "2026-12-21": {
+    "date": "2026.12.21",
+    "breakfast": null,
+    "lunch": null,
+    "dinner": null,
+    "weekday": 0
+  },
+  "2026-12-22": {
+    "date": "2026.12.22",
+    "breakfast": null,
+    "lunch": null,
+    "dinner": null,
+    "weekday": 1
   }
 }
