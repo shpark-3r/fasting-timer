@@ -71,14 +71,24 @@
   "2026-12-21": {
     "date": "2026.12.21",
     "breakfast": null,
-    "lunch": null,
+    "lunch": [
+      "정식(4500)",
+      "치즈닭갈비덮밥(chicken included)",
+      "맑은우동국물",
+      "허니버터감자튀김",
+      "요쿠르트",
+      "단무지"
+    ],
     "dinner": null,
     "weekday": 0
   },
   "2026-12-22": {
     "date": "2026.12.22",
     "breakfast": null,
-    "lunch": null,
+    "lunch": [
+      "정식(4500)",
+      "순살돈까스/소스"
+    ],
     "dinner": null,
     "weekday": 1
   }
