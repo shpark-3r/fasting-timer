@@ -1,11 +1,4 @@
 {
-  "2026-12-20": {
-    "date": "2026.12.20",
-    "breakfast": null,
-    "lunch": null,
-    "dinner": null,
-    "weekday": 6
-  },
   "2026-12-21": {
     "date": "2026.12.21",
     "breakfast": null,
@@ -69,5 +62,12 @@
     "lunch": null,
     "dinner": null,
     "weekday": 5
+  },
+  "2026-12-27": {
+    "date": "2026.12.27",
+    "breakfast": null,
+    "lunch": null,
+    "dinner": null,
+    "weekday": 6
   }
 }
