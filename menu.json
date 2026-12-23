@@ -1,46 +1,27 @@
 {
-  "2026-12-22": {
-    "date": "2026.12.22",
-    "breakfast": null,
-    "lunch": [
-      "정식(4500)",
-      "꼬치어묵우동",
-      "참치마요주먹밥",
-      "새우튀김",
-      "단무지"
-    ],
-    "dinner": null,
-    "weekday": 1
-  },
   "2026-12-23": {
     "date": "2026.12.23",
     "breakfast": null,
-    "lunch": [
-      "정식(5500)",
-      "닭다리백숙(chicken included)",
-      "메추리알장조림",
-      "요쿠르트",
-      "깍두기"
-    ],
+    "lunch": null,
     "dinner": null,
-    "weekday": 2
+    "weekday": 2,
+    "error": "HTTPSConnectionPool(host='mobileadmin.cnu.ac.kr', port=443): Max retries exceeded with url: /food/index.jsp?searchYmd=2026.12.23&searchLang=OCL04.10&searchView=cafeteria&searchCafeteria=OCL03.02&Language_gb=OCL04.10 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mobileadmin.cnu.ac.kr', port=443) at 0x7f981dbb7350>, 'Connection to mobileadmin.cnu.ac.kr timed out. (connect timeout=10)'))"
   },
   "2026-12-24": {
     "date": "2026.12.24",
     "breakfast": null,
-    "lunch": [
-      "정식(4500)",
-      "순살돈까스/소스"
-    ],
+    "lunch": null,
     "dinner": null,
-    "weekday": 3
+    "weekday": 3,
+    "error": "HTTPSConnectionPool(host='mobileadmin.cnu.ac.kr', port=443): Max retries exceeded with url: /food/index.jsp?searchYmd=2026.12.24&searchLang=OCL04.10&searchView=cafeteria&searchCafeteria=OCL03.02&Language_gb=OCL04.10 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mobileadmin.cnu.ac.kr', port=443) at 0x7f981dbd0ed0>, 'Connection to mobileadmin.cnu.ac.kr timed out. (connect timeout=10)'))"
   },
   "2026-12-25": {
     "date": "2026.12.25",
     "breakfast": null,
     "lunch": null,
     "dinner": null,
-    "weekday": 4
+    "weekday": 4,
+    "error": "HTTPSConnectionPool(host='mobileadmin.cnu.ac.kr', port=443): Max retries exceeded with url: /food/index.jsp?searchYmd=2026.12.25&searchLang=OCL04.10&searchView=cafeteria&searchCafeteria=OCL03.02&Language_gb=OCL04.10 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mobileadmin.cnu.ac.kr', port=443) at 0x7f981dbd2a10>, 'Connection to mobileadmin.cnu.ac.kr timed out. (connect timeout=10)'))"
   },
   "2026-12-26": {
     "date": "2026.12.26",
@@ -59,15 +40,17 @@
   "2026-12-28": {
     "date": "2026.12.28",
     "breakfast": null,
-    "lunch": [
-      "정식(6000)",
-      "부대찌개(pork included)",
-      "돈불고기(pork included)",
-      "연두부&양념장",
-      "새송이들깨무침",
-      "깍두기"
-    ],
+    "lunch": null,
     "dinner": null,
-    "weekday": 0
+    "weekday": 0,
+    "error": "HTTPSConnectionPool(host='mobileadmin.cnu.ac.kr', port=443): Max retries exceeded with url: /food/index.jsp?searchYmd=2026.12.28&searchLang=OCL04.10&searchView=cafeteria&searchCafeteria=OCL03.02&Language_gb=OCL04.10 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mobileadmin.cnu.ac.kr', port=443) at 0x7f981dbe0750>, 'Connection to mobileadmin.cnu.ac.kr timed out. (connect timeout=10)'))"
+  },
+  "2026-12-29": {
+    "date": "2026.12.29",
+    "breakfast": null,
+    "lunch": null,
+    "dinner": null,
+    "weekday": 1,
+    "error": "HTTPSConnectionPool(host='mobileadmin.cnu.ac.kr', port=443): Max retries exceeded with url: /food/index.jsp?searchYmd=2026.12.29&searchLang=OCL04.10&searchView=cafeteria&searchCafeteria=OCL03.02&Language_gb=OCL04.10 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mobileadmin.cnu.ac.kr', port=443) at 0x7f981dbd3210>, 'Connection to mobileadmin.cnu.ac.kr timed out. (connect timeout=10)'))"
   }
 }
