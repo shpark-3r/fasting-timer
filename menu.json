@@ -1,14 +1,4 @@
 {
-  "2026-12-29": {
-    "date": "2026.12.29",
-    "breakfast": null,
-    "lunch": [
-      "정식(5500)",
-      "고구마치즈돈까스(pork included)"
-    ],
-    "dinner": null,
-    "weekday": 1
-  },
   "2026-12-30": {
     "date": "2026.12.30",
     "breakfast": null,
@@ -71,5 +61,21 @@
     ],
     "dinner": null,
     "weekday": 0
+  },
+  "2027-01-05": {
+    "date": "2027.01.05",
+    "breakfast": [
+      "정식(1000)",
+      "소고기볶음밥(beef included)",
+      "맑은우동국물",
+      "닭강정(chicken included)",
+      "깍두기"
+    ],
+    "lunch": [
+      "정식(5500)",
+      "로제치킨까스(chicken included)"
+    ],
+    "dinner": null,
+    "weekday": 1
   }
 }
