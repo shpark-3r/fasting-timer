@@ -1,17 +1,4 @@
 {
-  "2026-12-30": {
-    "date": "2026.12.30",
-    "breakfast": null,
-    "lunch": [
-      "정식(4500)",
-      "손만두국(pork included)",
-      "비엔나케찹조림(pork included)",
-      "도시락김",
-      "깍두기"
-    ],
-    "dinner": null,
-    "weekday": 2
-  },
   "2026-12-31": {
     "date": "2026.12.31",
     "breakfast": null,
@@ -77,5 +64,25 @@
     ],
     "dinner": null,
     "weekday": 1
+  },
+  "2027-01-06": {
+    "date": "2027.01.06",
+    "breakfast": [
+      "정식(1000)",
+      "삼계닭죽(chicken included)",
+      "메추리알장조림",
+      "첵스초코",
+      "우유",
+      "깍두기"
+    ],
+    "lunch": [
+      "정식(4500)",
+      "부대찌개(pork included)",
+      "미니돈까스(pork included)",
+      "도시락김",
+      "깍두기"
+    ],
+    "dinner": null,
+    "weekday": 2
   }
 }
