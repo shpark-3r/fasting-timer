@@ -1,11 +1,4 @@
 {
-  "2027-01-01": {
-    "date": "2027.01.01",
-    "breakfast": null,
-    "lunch": null,
-    "dinner": null,
-    "weekday": 4
-  },
   "2027-01-02": {
     "date": "2027.01.02",
     "breakfast": null,
@@ -90,5 +83,25 @@
     ],
     "dinner": null,
     "weekday": 3
+  },
+  "2027-01-08": {
+    "date": "2027.01.08",
+    "breakfast": [
+      "정식(1000)",
+      "감자다시마국",
+      "고추마요떡갈비(pork included)",
+      "비엔나야채볶음(pork included)",
+      "배추김치"
+    ],
+    "lunch": [
+      "정식(4500)",
+      "안동찜닭덮밥(chicken included)",
+      "미역된장국",
+      "메밀전병",
+      "요쿠르트",
+      "배추김치"
+    ],
+    "dinner": null,
+    "weekday": 4
   }
 }
